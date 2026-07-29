@@ -1,0 +1,20 @@
+# Virtual environments
+.venv/
+env/
+venv/
+ENV/
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Temporary MKV artifacts created during encoding
+*.tmp.mkv
+
+# IDEs & OS artifacts
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
