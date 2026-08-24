@@ -110,60 +110,6 @@ audio-track-tool/
     └── test_mkv_comptadd.py # Automated unit test suite
 ```
 
----
-
-## 🧪 Running Automated Tests
-
-To run the unit test suite:
-
-```bash
-python -m unittest tests/test_mkv_comptadd.py
-```
-
----
-
-## 📖 Step-by-Step: How to Publish to GitHub
-
-Follow these steps to publish this repository on GitHub for public use:
-
-### Step 1: Install Git & Initialize Repository
-Open your terminal in the `audio-track-tool` directory and run:
-
-```bash
-git init
-git add .
-git commit -m "Initial commit: Production-ready MKV audio track converter CLI"
-```
-
-### Step 2: Create a New Repository on GitHub
-1. Go to [github.com/new](https://github.com/new).
-2. Enter Repository Name: `audio-track-tool` (or `mkv-comptadd`).
-3. Set Visibility: **Public**.
-4. Do **NOT** check "Initialize with README", "Add .gitignore", or "Choose a license" (we already created these files).
-5. Click **Create repository**.
-
-### Step 3: Link Local Repository and Push
-Copy the commands shown on GitHub under "push an existing repository from the command line" and run them in your terminal:
-
-```bash
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/audio-track-tool.git
-git push -u origin main
-```
-
-*(Replace `YOUR_USERNAME` with your actual GitHub username)*
-
-### Step 4: Verify Your GitHub Release
-1. Refresh your GitHub repository page.
-2. Verify that `README.md`, `mkv_comptadd.py`, `LICENSE`, `requirements.txt`, `.gitignore`, and `tests/` are published cleanly.
-3. (Optional) Create a Git Release tag:
-   ```bash
-   git tag -a v1.0.0 -m "Release v1.0.0: Initial stable release"
-   git push origin v1.0.0
-   ```
-
----
-
 ## 📄 License
 
 Distributed under the **MIT License**. See [`LICENSE`](LICENSE) for details.
